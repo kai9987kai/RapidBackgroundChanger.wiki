@@ -1,5 +1,5 @@
 Welcome to the RapidBackgroundChanger wiki!
-Rapid Background Changer rapidly changes your windows background. python modules needed: pywin32, webbrowser and keyboard
+Rapid Background Changer rapidly changes your windows background. python modules needed: pywin32 and keyboard
 
 
 
